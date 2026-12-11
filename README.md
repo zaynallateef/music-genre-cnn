@@ -1,8 +1,4 @@
-# Music Genre Classification — شرح البوستر للفريق
-
-> Machine Learning Project | CNN & Mel Spectrograms
->
-> الهدف من الملف إن كل واحد بالفريق يفهم المصطلحات الموجودة بالبوستر، ويقدر يشرحها بطريقته أثناء المناقشة. الشرح باللهجة الأردنية، والمصطلحات التقنية بالإنجليزي زي ما هي.
+# Music Genre Classification
 
 ## محتويات الملف
 
@@ -15,7 +11,6 @@
 - [07 — Experimental Results](#07--experimental-results)
 - [08 — Discussion and Limitations](#08--discussion-and-limitations)
 - [09 — Real-World Applications](#09--real-world-applications)
-- [10 — أسئلة متوقعة بالمناقشة](#10--أسئلة-متوقعة-بالمناقشة)
 
 ---
 
@@ -536,21 +531,7 @@ Validation بنستخدمها لمراقبة التدريب واتخاذ قرا�
 
 > مشروعنا هو Music Genre Classification. استخدمنا GTZAN Dataset، وبعد حذف ملف تالف صار عنا 999 أغنية موزعة على 10 Genres. قسمنا البيانات على مستوى الأغاني قبل المعالجة عشان نتجنب Data Leakage. بعدين وحدنا الصوت على 22,050 Hz وقسمنا كل أغنية لعشرة أجزاء، كل جزء ثلاث ثواني. حولنا كل جزء لـ Mel Spectrogram بحجم 64 × 130، ودربنا CNN فيه أربع Convolution Blocks. الموديل بطلع احتمالات للأنواع العشرة لكل Segment، وبناخذ متوسط الاحتمالات عشان نحدد نوع الأغنية كاملة. حققنا 79.73% Testing Accuracy على مستوى الأجزاء و85.33% على مستوى الأغاني. لسه في فرق بين التدريب والاختبار، فممكن نحسن الموديل مستقبلاً باستخدام بيانات أكثر وتطوير إعدادات التدريب.
 
----
-
-## Team Members
-
-| Name | Student ID |
-|---|---|
-| Zain Allateef | 202311433 |
-| Laith Jaradat | 202312587 |
-| Zaid Shadfan | 202311755 |
-| Abdullah Abutaleb | 202313684 |
-
-## Project Sources
-
-- `code(1).ipynb` — الكود ونتائج التنفيذ الفعلية: Dataset split، preprocessing، model summary، training curves، classification report، ونتائج التقييم.
-- `music_genre_classification_research_poster.png` — البوستر النهائي وأقسامه.
+--
 - `Music_Genre_Classification_Poster(2).pdf` — البوستر الأصلي كمرجع للتصميم والمحتوى العام.
 
 ملاحظة: الشروحات والأمثلة التعليمية هون للتوضيح. الأرقام الخاصة بالمشروع مأخوذة من نتائج الـ Notebook، أما الأمثلة المبسطة مثل Probability Averaging فهي أمثلة افتراضية، مش نتائج تجارب إضافية. إذا في اختلاف بين رسومات البوستر المولدة بصرياً ونتائج الـ Notebook، اعتمدوا على الـ Notebook كمصدر للأرقام والمنحنيات الحقيقية.
