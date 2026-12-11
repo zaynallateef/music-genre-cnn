@@ -443,7 +443,7 @@ flowchart TD
 
 ---
 
-## 10 — أسئلة متوقعة بالمناقشة
+## 10 — أسئلة
 
 **Q1: Why did you use a CNN for audio classification?**
 
